@@ -10,7 +10,11 @@ def weight_rmd(select):
             return "추천 루틴 : 덤벨 풀오버 - 벤치프레스 - 인클 덤프 - 등등등"
         else:
             return "잘못된 입력입니다."
+        
+exercise_list = ["press","row","leg","arm"]
+user_choice = input("루틴 추천을 받고싶은 운동 부위 :(press,row,leg,arm) : ").strip(" ")
 
-user_choice = input("루틴을 받고싶은 운동 부위 :(press,row,leg,arm)")    
-
-print(weight_rmd(user_choice))
+if user_choice not in exercise_list :
+    print("추천받을 수 없는 부위입니다.")
+else:
+    print(weight_rmd(user_choice))
