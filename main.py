@@ -10,6 +10,14 @@ def weight_rmd(select):
             return "추천 루틴 : 덤벨 풀오버 - 벤치프레스 - 인클 덤프 - 등등등"
         else:
             return "잘못된 입력입니다."
+    if select == "row" :
+        slc_row = input("두께 중심인가요? , 넓이 중심인가요? - '두께' 또는 '넓이'로 입력 :").strip(" ")
+        if slc_row == "두께" :
+            return "추천 루틴 : 덤벨 풀오버 - 인클벤치투암덤벨로우 - 티바로우 - 하이로우 - 시티드로우 - 인클 덤벨컬 - 케이블해머컬"
+        elif slc_row == "넓이" : 
+            return "추천 루틴 : 덤벨 풀오버 - 암풀다운 - 풀업 - 렛풀다운 - 뉴트럴그립 하이로우 - 인클 덤벨컬 - 케이블해머컬"
+        else:
+            return "잘못된 입력입니다."
         
 exercise_list = ["press","row","leg","arm"]
 user_choice = input("루틴 추천을 받고싶은 운동 부위 :(press,row,leg,arm) : ").strip(" ")
