@@ -18,6 +18,14 @@ def weight_rmd(select):
             return "추천 루틴 : 덤벨 풀오버 - 암풀다운 - 풀업 - 렛풀다운 - 뉴트럴그립 하이로우 - 인클 덤벨컬 - 케이블해머컬"
         else:
             return "잘못된 입력입니다."
+    if select == "leg" :
+        slc_leg = input("앞다리 중심인가요? 뒷다리 중심인가요? - '앞다리' 또는 '뒷다리'로 입력 : ").strip(" ")
+        if slc_leg == "앞다리" :
+            return "추천 루틴 : 아웃/이너 타이 - 스쿼트 - 핵스쿼트 - 레그 익스텐션"
+        elif slc_leg =="뒷다리" :
+            return "추천 루틴 : 아웃/이너 타이 - 루마니안데드 - 데드 - 레그 컬"
+        else:
+            return "잘못된 입력입니다."
         
 exercise_list = ["press","row","leg","arm"]
 user_choice = input("루틴 추천을 받고싶은 운동 부위 :(press,row,leg,arm) : ").strip(" ")
