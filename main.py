@@ -27,6 +27,16 @@ def weight_rmd(select):
         else:
             return "잘못된 입력입니다."
         
+    if select == "arm" :
+        slc_arm = input("삼두 중심인가요? 이두 중심인가요? - '삼두' 또는 '이두'로 입력 : ").strip(" ")
+        if slc_arm == "삼두" :
+            return "추천 루틴 : 푸쉬다운 - 라트익&리버스컬 - 클로즈그립 벤치 - 인클 덤벨컬 - 케이블 해머컬"
+        elif slc_arm =="이두" :
+            return "추천 루틴 : 인클 덤벨컬 - 라트익&이지바컬 - 케이블 해머컬&푸쉬다운 - 원암 케이블컬"
+        else:
+            return "잘못된 입력입니다."
+#추천 루틴 작업 끝
+
 exercise_list = ["press","row","leg","arm"]
 user_choice = input("루틴 추천을 받고싶은 운동 부위 :(press,row,leg,arm) : ").strip(" ")
 
